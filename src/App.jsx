@@ -11,7 +11,7 @@ import Contact from './pages/Contact.jsx';
 function ScrollReset() {
   const { pathname, hash } = useLocation();
   useEffect(() => {
-    if (hash) requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'nearest' }));
+    if (hash) requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'start', inline: 'nearest' }));
     else window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [pathname, hash]);
   return null;
